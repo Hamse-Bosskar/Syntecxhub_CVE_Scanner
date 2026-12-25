@@ -1,0 +1,1 @@
+# Syntecxhub_CVE_Scanner
